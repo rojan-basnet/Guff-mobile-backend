@@ -11,7 +11,7 @@ const commentSchema = new mongoose.Schema({
     comment: { type: String, required: true }
 })
 const postSchema = new mongoose.Schema({
-    uploaderName: { type: String, required: true },
+    uploaderName: { type: String },
     uploaderId: { type: mongoose.Schema.Types.ObjectId, required: true, ref: "User" },
     title: { type: String },
     images: [{ type: String }],
